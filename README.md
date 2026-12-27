@@ -1,22 +1,23 @@
 # OSFL
 
-**Created by Devin B. Royal**
+Created by Devin B. Royal
 
 Copyright © 2026 Devin B. Royal. All Rights Reserved.
 
-OSFL is a JAVA1KIND™ os federation trust layer created by Devin B. Royal.
+## Proprietary source snapshot
 
-- Creator / copyright holder: **Devin B. Royal**
-- Brand: JAVA1KIND™
-- Website: https://java1kind.xyz
-- Registry ID: J1K-0034
-- Status: Implemented
+This repository contains proprietary JAVA1KIND™ source code created by Devin B. Royal. Publication of this source does not grant a licence to use, copy, modify, distribute, or create derivative works, except where a separate licence file in this repository expressly grants those rights.
 
-This repository is a public showcase and registry record. Source code is
-proprietary and is not published here unless Devin B. Royal expressly
-releases it. No licence is granted by viewing this repository. For
-licensing, evaluation, or partnership inquiries, use https://java1kind.xyz.
+Repository visibility at publication: **public**.
+
+### Included source components
+
+- `.` — source component `seop-osfl-handoff/mirror/docs/osfl-internet-draft.md` (1 files)
+
+Runtime state, credentials, private keys, environment files, dependency directories, databases, logs, backups, and generated build caches were excluded from this snapshot.
 
 ---
 
-Created by Devin B. Royal. Copyright © 2026 Devin B. Royal. All Rights Reserved.
+Created by Devin B. Royal
+
+Copyright © 2026 Devin B. Royal. All Rights Reserved.
